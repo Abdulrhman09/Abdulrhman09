@@ -10,12 +10,24 @@ Software engineer in Riyadh and founder of **Darna Studio**. I build VR systems 
 
 ### أعمالي | Work
 
-| | |
-|---|---|
-| **[الطريف: ذاكرة الطين<br>Turaif: Memory of Clay](https://github.com/Abdulrhman09/turaif-memory-of-clay)** | لعبة ثنائية الأبعاد في حي الطريف بالدرعية، [تلعب مقطعها من المتصفح](https://abdulrhman09.github.io/turaif-memory-of-clay/).<br>A 2D game set in historic Diriyah, with a [chapter you can play in the browser](https://abdulrhman09.github.io/turaif-memory-of-clay/). |
-| **الواقع الافتراضي للتوأم الرقمي<br>VR for a digital twin** | نظام الواقع الافتراضي للتوأم الرقمي لمعمل غاز الفاضلي: عرض 360 درجة بنقاط تفاعلية وبيانات الأصول.<br>The VR system for the Fadhili Gas Plant digital twin: 360° views with interactive hotspots and asset data. |
-| **سند<br>Sanad** | منصة لإدارة مكاتب المحاماة، من القضايا والعقود إلى المالية. الكود خاص.<br>A practice management platform for law firms, from cases and contracts to finance. Private code. |
-| **دارنا: أرض الأوّلين<br>DARNA** | لعبة أكشن وتقمص أدوار عن مناطق المملكة وتراثها، قيد التطوير.<br>An action RPG across Saudi Arabia's heritage regions, in development. |
+<table>
+<tr>
+<td><b><a href="https://github.com/Abdulrhman09/turaif-memory-of-clay">الطريف: ذاكرة الطين<br>Turaif: Memory of Clay</a></b></td>
+<td><p dir="rtl">لعبة ثنائية الأبعاد في حي الطريف بالدرعية، <a href="https://abdulrhman09.github.io/turaif-memory-of-clay/">تلعب مقطعها من المتصفح</a>.</p>A 2D game set in historic Diriyah, with a <a href="https://abdulrhman09.github.io/turaif-memory-of-clay/">chapter you can play in the browser</a>.</td>
+</tr>
+<tr>
+<td><b>الواقع الافتراضي للتوأم الرقمي<br>VR for a digital twin</b></td>
+<td><p dir="rtl">نظام الواقع الافتراضي للتوأم الرقمي لمعمل غاز الفاضلي: عرض 360 درجة بنقاط تفاعلية وبيانات الأصول.</p>The VR system for the Fadhili Gas Plant digital twin: 360° views with interactive hotspots and asset data.</td>
+</tr>
+<tr>
+<td><b>سند<br>Sanad</b></td>
+<td><p dir="rtl">منصة لإدارة مكاتب المحاماة، من القضايا والعقود إلى المالية. الكود خاص.</p>A practice management platform for law firms, from cases and contracts to finance. Private code.</td>
+</tr>
+<tr>
+<td><b>دارنا: أرض الأوّلين<br>DARNA</b></td>
+<td><p dir="rtl">لعبة أكشن وتقمص أدوار عن مناطق المملكة وتراثها، قيد التطوير.</p>An action RPG across Saudi Arabia's heritage regions, in development.</td>
+</tr>
+</table>
 
 ### أدواتي | Tools
 
